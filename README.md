@@ -2,7 +2,7 @@
 
 # 🗓️ Dowit
 
-`Versión actual: 2.2.0`
+`Versión actual: 2.3.0`
 
 </div>
 
